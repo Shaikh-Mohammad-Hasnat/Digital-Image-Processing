@@ -2,6 +2,10 @@
 
 Classic image-processing operations from my DIP coursework, written with NumPy and OpenCV to see how each one actually works.
 
+![DIP demo](docs/dip_demo.png)
+
+The same operations on a sample image (a land-cover map from my GIS project).
+
 ## What's inside
 
 | Folder | Topic |
@@ -24,4 +28,4 @@ Most scripts open an image and show the result in an OpenCV window. Edit the fil
 Real-time versions (webcam apps, motion detection, gesture control): [OpenCV-Vision-Lab](https://github.com/Shaikh-Mohammad-Hasnat/OpenCV-Vision-Lab).
 
 ## Author
-Shaikh Mohammad Hasnat, [GitHub](https://github.com/Shaikh-Mohammad-Hasnat)
+Shaikh Mohammad Hasnat, [GitHub](https://github.com/Shaikh-Mohammad-Hasnat), [LinkedIn](https://www.linkedin.com/in/shaikh-mohammad-hasnat-698a08335)
